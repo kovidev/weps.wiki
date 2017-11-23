@@ -39,3 +39,9 @@
 
 이 문서는 현재 작성된 Format 을 설명하기 위한 문서 입니다. 
 반드시 Format 을 따르지 않아도 되지만 이슈에 대한 내용은 구체적으로 기제를 해주시길 바랍니다. 
+
+
+## Template 자료
+* (월간활동내역서를 구글문서로 이전) 과 같은 전체 Format 및 간단한 markdown 문법은 [여기](https://github.com/kovidev/weps/wiki/issues-%EC%9E%91%EC%84%B1-Format-Guide)를 참고 하세요.
+
+* 간소화된 방법은 [여기1](https://github.com/kovidev/weps/wiki/Issues-template-format-%EC%98%88%EC%A0%9C-1) 과 [여기2](https://github.com/kovidev/weps/wiki/Issues-template-format-%EC%98%88%EC%A0%9C-2) 를 참고 하세요.
