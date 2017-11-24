@@ -28,24 +28,16 @@
 ## 추가기능 (이 목록은 markdown 문법에 대한 설명입니다. 실제 문서 작성시 참고만 하시고 삭제 하세요.)
 
 * 링크는 구성은 아래와 같습니다.
-<pre>
-<code>
-	[링크 Title](url주소)
-</code>	
-</pre>
 
+[링크 Title](url주소)
 
 [네이버로](https://naver.com)
 
 * 이미지는 다음과 같습니다. 
 	* 이미지 업로드시 반드시 web 상에 있는 Image 주소가 있어야 합니다.
 	* Drop box 등을 이용하시면 주소를 쉽게 만들 수 있습니다.
-<pre>
-	<code>
-	![Alt text](Image 주소)	
-	</code>
-</pre>
 
+![Alt text](Image 주소)	
 
 ![Alt text](https://camo.githubusercontent.com/202c9ae1d457d6109be6c4cf13db9cac5fd708a6/687474703a2f2f6366696c65362e75662e746973746f72792e636f6d2f696d6167652f32343236453634363534334339423435333243374230)
 
