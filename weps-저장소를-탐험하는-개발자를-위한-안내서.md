@@ -1,3 +1,5 @@
+![dontpanic.jpg](https://trello-attachments.s3.amazonaws.com/5806c38c4223d96ea7c5dc58/5a1a41d96b7eb71d69996d93/6e93d98ce9cc5c0d8e44c40d6a3293e5/dontpanic.jpg) 
+
 WEP란 것을 처음 접하고 아마 여러분의 머릿속에는 이런 질문이 떠올랐을 겁니다.
 
 > WEP는 뭐고 이슈는 또 뭐지? github에 가입하라는데 이건 또 뭐야? git이랑 github는 다른 거야?
